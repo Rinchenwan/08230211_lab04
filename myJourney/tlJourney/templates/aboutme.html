@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    {% load static %}
+    <meta charset="UTF-8">
+    <title>About Me</title>
+    <link rel="stylesheet" href="{% static 'styles/styles.css' %}">
+</head>
+
+<body>
+    <!-- Profile Image -->
+    <div class="profile-image">
+        <img src="{% static 'image/6325686318578470238.jpg' %}" alt="Profile Image">
+    </div>
+
+    <!-- About Me Section -->
+    <h1>About Me</h1>
+    <p><strong>Name:</strong> {{ me.name }}</p>
+    <p><strong>bio:</strong> {{ me.bio }}</p>
+    {% if me.email %}
+        <p><strong>Email:</strong> {{ me.email }}</p>
+    {% endif %}
+    {% if me.phone %}
+        <p><strong>Phone:</strong> {{ me.phone }}</p>
+    {% endif %}
+    {% if me.location %}
+        <p><strong>Location:</strong> {{ me.location }}</p>
+    {% endif %}
+
+    <!-- Navigation -->
+    <a href="{% url 'index' %}">⬅ Back to My Journey</a>
+</body>
+
+</html>

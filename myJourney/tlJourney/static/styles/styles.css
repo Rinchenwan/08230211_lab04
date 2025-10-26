@@ -1,0 +1,184 @@
+/* ===== General Page Styling ===== */
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #fbc2eb, #a6c1ee);
+    color: #333;
+    margin: 0;
+    padding: 40px;
+    line-height: 1.6;
+    animation: fadeIn 1.2s ease-in;
+}
+
+/* ===== Container for Content ===== */
+.container {
+    max-width: 900px;
+    margin: auto;
+    background: #ffffff;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+    animation: slideUp 1.2s ease-out;
+}
+
+/* ===== Heading Box ===== */
+.heading-box {
+    background: linear-gradient(135deg, #ffdde1, #ee9ca7);
+    padding: 25px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    margin-bottom: 30px;
+}
+
+.heading-box h1 {
+    color: #d63384;
+    font-size: 2.2em;
+    margin: 0;
+}
+
+/* ===== Intro Paragraph Box ===== */
+.intro-box {
+    background: linear-gradient(135deg, #fbc2eb, #a6c1ee);
+    padding: 25px 30px;
+    border-radius: 15px;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.1);
+    text-align: center;
+    margin-bottom: 40px;
+    color: #333;
+    font-size: 1.05em;
+}
+
+/* ===== Table Styling ===== */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 30px;
+    background-color: #fff;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+th, td {
+    padding: 15px;
+    text-align: left;
+    border: none;
+}
+
+th {
+    background: linear-gradient(135deg, #ff85a1, #f06292);
+    color: white;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+tr:nth-child(even) {
+    background-color: #fff0f6;
+}
+
+tr:hover {
+    background-color: #ffe0ec;
+    transition: 0.3s ease;
+}
+
+/* ===== Link / Button ===== */
+a {
+    display: inline-block;
+    margin-top: 25px;
+    text-decoration: none;
+    background: linear-gradient(135deg, #ff85a1, #f06292);
+    color: white;
+    padding: 12px 20px;
+    border-radius: 30px;
+    font-weight: bold;
+    text-align: center;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 10px rgba(240, 98, 146, 0.4);
+}
+
+a:hover {
+    background: linear-gradient(135deg, #d63384, #ff69b4);
+    transform: translateY(-3px);
+    box-shadow: 0 8px 18px rgba(214, 51, 132, 0.5);
+}
+
+/* ===== Proof Images Section ===== */
+
+.proof-title {
+    text-align: center;
+    font-size: 2rem;
+    font-weight: 600;
+    margin-top: 30px;
+    margin-bottom: 30px;
+    color: #333;
+    letter-spacing: 1px;
+    font-family: "Poppins", sans-serif;
+}
+
+.image-container {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    flex-wrap: wrap; /* ensures responsiveness */
+    gap: 40px;
+    padding: 20px;
+}
+
+.image-item {
+    background: #ffffff;
+    border-radius: 20px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+    text-align: center;
+    width: 420px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.image-item:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+.image-item p {
+    font-weight: 500;
+    font-size: 1.1rem;
+    margin-bottom: 15px;
+    color: #444;
+    font-family: "Poppins", sans-serif;
+}
+
+.image-item img {
+    width: 100%;
+    border-radius: 15px;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+}
+
+.image-item img:hover {
+    transform: scale(1.03);
+}
+
+/* ===== Responsive Design ===== */
+@media (max-width: 900px) {
+    .image-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .image-item {
+        width: 90%;
+    }
+}
+
+
+
+/* ===== Animations ===== */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(15px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes slideUp {
+    from { opacity: 0; transform: translateY(30px); }
+    to { opacity: 1; transform: translateY(0); }
+}

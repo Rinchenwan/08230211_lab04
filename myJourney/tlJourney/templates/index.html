@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    {% load static %}
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Learning Journey</title>
+    <link rel="stylesheet" href="{% static 'styles/styles.css' %}">
+</head>
+
+<body>
+    <div class="container">
+
+        <!-- Heading Box -->
+        <div class="heading-box">
+            <h1>Welcome to My Learning Journey</h1>
+        </div>
+
+        <!-- Intro Paragraph Box -->
+        <div class="intro-box">
+            <p>
+                The following are my learning journeys that beautifully capture the different schools I have attended
+                and the milestones I’ve achieved along the way. Each stage represents a step forward in my personal and
+                academic growth.
+            </p>
+        </div>
+
+        <!-- Table -->
+        <table>
+            <thead>
+                <tr>
+                    <th>School Name</th>
+                    <th>Level</th>
+                    <th>Duration</th>
+                    <th>Description</th>
+                </tr>
+            </thead>
+            <tbody>
+                {% for j in journeys %}
+                <tr>
+                    <td>{{ j.school_name }}</td>
+                    <td>{{ j.level }}</td>
+                    <td>{{ j.duration }}</td>
+                    <td>{{ j.description }}</td>
+                </tr>
+                {% empty %}
+                <tr>
+                    <td colspan="4">No learning journey found.</td>
+                </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+
+        <!-- Link Button -->
+        <a href="{% url 'aboutMe' %}">About Me →</a>
+
+        <!-- Proof Images Section -->
+        <h2 class="proof-title">Admin Interface</h2>
+
+        <div class="image-container">
+            <div class="image-item">
+                <p>📸 About Me Proof</p>
+                <img src="{% static 'image/Screenshot 2025-10-22 103216.png' %}" alt="About Me Proof">
+            </div>
+
+            <div class="image-item">
+                <p>Learning Journey Proof</p>
+                <img src="{% static 'image/Screenshot 2025-10-22 103159.png' %}" alt="Learning Journey Proof">
+            </div>
+        </div>
+
+</body>
+
+</html>
